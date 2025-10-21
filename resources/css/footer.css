@@ -1,0 +1,38 @@
+    /*Le footer*/
+    footer{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-top: 50px;
+        margin-bottom: 80px;
+    }
+
+    footer img{
+        width: 80px;
+        margin-bottom: 10px;
+    }
+
+    footer  p{
+
+        margin-bottom: 30px;
+        color: rgba(240, 248, 255, 0.9);
+        font-size: 18px;
+    }
+
+    footer .Caution h3{
+        font-size: 13px;
+    }
+    
+    footer .Caution{
+        width: 85%;
+        text-align: center;
+    }
+
+ .Caution h3{
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    color: rgba(240, 248, 255, 0.842);
+    line-height: 1.5;
+ }

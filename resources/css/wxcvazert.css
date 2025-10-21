@@ -1,0 +1,100 @@
+.zx_pre{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    height: 50vh;
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.404)),url(https://i.ibb.co/Xr6kDfbd/welcome.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.zx_pre h1{
+    width:100%;
+    text-align: center;
+}
+
+.form_body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.zx_main{
+      margin-top: 80px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      width: 90%;
+
+}
+
+
+.zx_main h2{
+    margin-bottom: 20px;
+}
+
+.zx_main textarea{
+    background-color: rgba(255, 255, 255, 0.836);
+}
+
+
+.zx_mai_title textarea{
+    width: 400px;
+    padding: 8px;
+    font-size: 18px;
+    height: 70px;
+    outline: none;
+    color: black;
+    border-radius: 10px;
+}
+
+
+
+
+.zx_mai_desc{
+    margin-top: 50px;
+}
+
+
+
+.zx_mai_desc textarea{
+    width: 450px;
+    height: 250px;
+    color: black;
+    font-size: 15px;
+    outline: none;
+    padding: 8px;
+    border-radius: 10px;
+}
+
+
+.zx_mai_cover{
+    margin-top: 40px;
+}
+
+
+.zx_mai_cover input{
+    padding: 15px;
+    width: 400px;
+    border-radius: 10px;
+    outline: none;
+    color: rgb(0, 0, 0);
+    font-size: 15px;
+    background-color: rgba(255, 255, 255, 0.836);
+}
+
+.zx_sub {
+    margin-top: 80px;
+}
+
+.zx_sub input{
+   padding: 10px;
+   color: black;
+   font-size: 18px;
+   border-radius: 10px;
+   outline: none;
+   cursor: pointer;
+}

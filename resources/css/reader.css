@@ -1,0 +1,148 @@
+/*Le background*/
+.readerback{
+    width: 100%;
+    height: 60%;
+    position: absolute;
+    top: 15%;
+    filter: blur(20px);
+
+}
+
+.mg_main_desc{
+    position: relative;
+    margin-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    width: 100%;
+    margin-bottom: 70px;
+}
+
+.main_dsc_i img{
+    width: 280px;
+    border-radius: 15px;
+    border: 3px solid black;
+}
+
+.main_desc_t{
+    width: 50%;
+}
+
+
+.main_desc_t h1{
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.main_desc_t p{
+     color: rgb(255, 255, 255);
+    width: 90%;
+    font-size: 18px;
+    line-height: 1.5;
+    font-family: 'Poppins', sans-serif;
+    border-radius: 15px;
+}
+
+.main_desc_b{
+    margin-top: 40px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.main_desc_b button{
+    color: white;
+    border-radius: 15px;
+    border: transparent;
+    outline: none;
+    font-size: 15px;
+    padding: 10px;
+    background-color: #149192;
+}
+
+
+
+
+
+
+
+
+
+
+/*Second part*/
+.mg_main_chap{
+    display: flex;
+}
+
+.main_chap_par_u{
+    width: 35%;
+
+}
+
+.main_chap_par_d{
+    width: 65%;
+}
+
+
+
+.chap_par_d_tit h1{
+    font-size: 30px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #149192;
+    margin-bottom: 30px;
+}
+
+.chap_obj_prin{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    overflow-y: auto;
+    height: 380px;
+
+       scrollbar-width: thin; /* Firefox */
+    scrollbar-color: #149192 transparent; /* Firefox */
+
+}
+
+
+
+.chap_obj_prin::-webkit-scrollbar{
+    background-color: transparent;
+    width: 8px;
+}
+
+.chap_obj_prin::-webkit-scrollbar-thumb{
+    background-color: #149192;
+        border-radius: 10px;
+}
+
+
+
+
+
+
+.chap_obj_prin li{
+    width: 45%
+}
+
+.chap_obj_prin li a {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background-color: #2020206e;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.chap_obj_prin li a img{
+    width: 70px;
+    border-radius: 10px;
+}
+
+.chap_obj_prin li a {
+    font-size: 20px;
+      font-family: 'Poppins', sans-serif;
+}
